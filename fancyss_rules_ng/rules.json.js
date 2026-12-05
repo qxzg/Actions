@@ -1,9 +1,9 @@
 {
   "gfwlist": {
     "name": "gfwlist.gz",
-    "date": "2026-12-04 04:17",
-    "md5": "dc48946d1902c0971ae4c6f1f5ced2ac",
-    "count": "6709"
+    "date": "2026-12-05 10:04",
+    "md5": "8fbcf31ae1244e6fe8d8a1b31c67fc43",
+    "count": "6712"
   },
   "chnlist": {
     "name": "chnlist.gz",
@@ -22,16 +22,16 @@
   },
   "chnroute6": {
     "name": "chnroute6.txt",
-    "date": "2026-11-27 10:23",
-    "md5": "7913270fa08e20da6dc796f3682bf90f",
-    "count": "2046",
+    "date": "2026-12-05 10:04",
+    "md5": "702c69c5af1b8d37faef565bef75276f",
+    "count": "2047",
     "source": "apnic"
   },
   "adslist": {
     "name": "adslist.gz",
-    "date": "2026-12-02 23:46",
-    "md5": "c64707d3b314b4be80d83ceb1d21a4e1",
-    "count": "108148",
+    "date": "2026-12-05 10:04",
+    "md5": "fc7e9e4f6a42996a1b4d74fd5e716bca",
+    "count": "108784",
     "source": "anti-ad",
     "url": "https://anti-ad.net/domains.txt"
   },
