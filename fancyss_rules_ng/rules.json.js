@@ -7,9 +7,9 @@
   },
   "chnlist": {
     "name": "chnlist.gz",
-    "date": "2026-12-04 04:17",
-    "md5": "1bd8636080d2134104e2a5ae7904270a",
-    "count": "109685",
+    "date": "2026-12-07 09:29",
+    "md5": "2a697e9bb78792fa12282a95a9029faf",
+    "count": "108992",
     "note": "merged from dnsmasq-china-list"
   },
   "chnroute": {
