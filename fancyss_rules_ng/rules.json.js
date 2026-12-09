@@ -7,24 +7,24 @@
   },
   "chnlist": {
     "name": "chnlist.gz",
-    "date": "2026-12-07 09:29",
-    "md5": "2a697e9bb78792fa12282a95a9029faf",
-    "count": "108992",
+    "date": "2026-12-09 12:17",
+    "md5": "88b1b3ea8818f37999f764c3a4d4222f",
+    "count": "108308",
     "note": "merged from dnsmasq-china-list"
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-08 14:32",
-    "md5": "8eb065a864dff186ed8684b688674ff3",
-    "count": "6903",
-    "count_ip": "357084600",
+    "date": "2026-12-09 12:17",
+    "md5": "3604cfd1510da421ecc4477d43042738",
+    "count": "6899",
+    "count_ip": "357072312",
     "source": "merged"
   },
   "chnroute6": {
     "name": "chnroute6.txt",
-    "date": "2026-12-05 10:04",
-    "md5": "702c69c5af1b8d37faef565bef75276f",
-    "count": "2047",
+    "date": "2026-12-09 12:17",
+    "md5": "2e287fde0aa48452ee9b560a6fb001b0",
+    "count": "2048",
     "source": "apnic"
   },
   "adslist": {
