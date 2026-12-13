@@ -76,15 +76,15 @@
   },
   "cdn_china": {
     "name": "cdn.txt",
-    "date": "2026-12-12 18:17",
-    "md5": "38a1fb6ab73234605b6d46cae2be023f",
-    "count": "108189"
+    "date": "2026-12-13 16:09",
+    "md5": "e8c37fea7b83d09c784e444b206d3fa6",
+    "count": "108151"
   },
   "chnlist_txt": {
     "name": "chnlist.txt",
-    "date": "2026-12-12 18:17",
-    "md5": "38a1fb6ab73234605b6d46cae2be023f",
-    "count": "108189",
+    "date": "2026-12-13 16:09",
+    "md5": "e8c37fea7b83d09c784e444b206d3fa6",
+    "count": "108151",
     "note": "same as cdn.txt with different name"
   },
   "apple_china": {
