@@ -7,9 +7,9 @@
   },
   "chnlist": {
     "name": "chnlist.gz",
-    "date": "2026-12-13 16:09",
-    "md5": "50a741b249d2b443649fad9c94ad6e8c",
-    "count": "108146",
+    "date": "2026-12-14 16:44",
+    "md5": "0e6ecff6b16eb016cd98e196ee96f0cb",
+    "count": "108108",
     "note": "merged from dnsmasq-china-list"
   },
   "chnroute": {
@@ -29,9 +29,9 @@
   },
   "adslist": {
     "name": "adslist.gz",
-    "date": "2026-12-11 17:51",
-    "md5": "fb964e604c2e8153f819ccd48db1a3cd",
-    "count": "111109",
+    "date": "2026-12-14 16:44",
+    "md5": "6724c2097381306d1524b91c45d27a3b",
+    "count": "109502",
     "source": "anti-ad",
     "url": "https://anti-ad.net/domains.txt"
   },
