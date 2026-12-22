@@ -40,10 +40,10 @@
   },
   "chnroute_misakaio": {
     "name": "chnroute_misakaio.txt",
-    "date": "2026-12-21 06:49",
-    "md5": "115e59d25d7f7e82413f1f8d7c7b4e29",
-    "count": "3849",
-    "count_ip": "282202112",
+    "date": "2026-12-22 09:52",
+    "md5": "c93ff232ecb7ecebde8c1283082d904f",
+    "count": "3852",
+    "count_ip": "282199552",
     "source": "misakaio",
     "url": "https://github.com/misakaio/chnroutes2/blob/master/chnroutes.txt"
   },
@@ -67,10 +67,10 @@
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-21 06:49",
-    "md5": "8f0682fb66b2135aa079eb563f646b00",
-    "count": "6900",
-    "count_ip": "357080504",
+    "date": "2026-12-22 09:52",
+    "md5": "a7a691caaeeb6726a57561e6e49f5610",
+    "count": "6901",
+    "count_ip": "357080760",
     "source": "fancyss",
     "url": "https://github.com/hq450/fancyss/tree/3.0/rules"
   },
