@@ -1,9 +1,9 @@
 {
   "gfwlist": {
     "name": "gfwlist.gz",
-    "date": "2026-12-26 07:33",
-    "md5": "0745d6285588c4a371c8a4b0eeba6d82",
-    "count": "6717"
+    "date": "2026-12-27 07:00",
+    "md5": "43e3d03f9a30e986d5846f616fd5cc86",
+    "count": "6748"
   },
   "chnlist": {
     "name": "chnlist.gz",
