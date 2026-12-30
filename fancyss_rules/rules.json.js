@@ -40,10 +40,10 @@
   },
   "chnroute_misakaio": {
     "name": "chnroute_misakaio.txt",
-    "date": "2026-12-29 10:35",
-    "md5": "2d91c830ec075380fb3733f579216c5d",
-    "count": "3857",
-    "count_ip": "282345216",
+    "date": "2026-12-30 08:57",
+    "md5": "925aaa5dfc19a3ed15b2aa48d5e59af3",
+    "count": "3854",
+    "count_ip": "282341888",
     "source": "misakaio",
     "url": "https://github.com/misakaio/chnroutes2/blob/master/chnroutes.txt"
   },
