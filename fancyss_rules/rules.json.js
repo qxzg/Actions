@@ -40,10 +40,10 @@
   },
   "chnroute_misakaio": {
     "name": "chnroute_misakaio.txt",
-    "date": "2026-12-30 08:57",
-    "md5": "925aaa5dfc19a3ed15b2aa48d5e59af3",
-    "count": "3854",
-    "count_ip": "282341888",
+    "date": "2027-01-01 08:55",
+    "md5": "7b432439af075a327523fefcf6b026be",
+    "count": "3853",
+    "count_ip": "282342144",
     "source": "misakaio",
     "url": "https://github.com/misakaio/chnroutes2/blob/master/chnroutes.txt"
   },
@@ -67,24 +67,24 @@
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-26 07:33",
-    "md5": "90866fa1837f43e452137b374c61ed59",
-    "count": "6912",
-    "count_ip": "357091512",
+    "date": "2027-01-01 08:55",
+    "md5": "bdfbae56a13d5b0981ea9f61b5dfc467",
+    "count": "6911",
+    "count_ip": "357091256",
     "source": "fancyss",
     "url": "https://github.com/hq450/fancyss/tree/3.0/rules"
   },
   "cdn_china": {
     "name": "cdn.txt",
-    "date": "2026-12-25 07:46",
-    "md5": "87186ebe623563e199bb1a9deb8f635d",
-    "count": "107892"
+    "date": "2027-01-01 08:55",
+    "md5": "50588bf7986ad3695cfac1850444ff4d",
+    "count": "107926"
   },
   "chnlist_txt": {
     "name": "chnlist.txt",
-    "date": "2026-12-25 07:46",
-    "md5": "87186ebe623563e199bb1a9deb8f635d",
-    "count": "107892",
+    "date": "2027-01-01 08:55",
+    "md5": "50588bf7986ad3695cfac1850444ff4d",
+    "count": "107926",
     "note": "same as cdn.txt with different name"
   },
   "apple_china": {
