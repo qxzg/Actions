@@ -29,9 +29,9 @@
   },
   "adslist": {
     "name": "adslist.gz",
-    "date": "2027-01-01 08:55",
-    "md5": "a83d2309035ca4e040abd6a3c6e42ec1",
-    "count": "116278",
+    "date": "2027-01-02 08:55",
+    "md5": "78e19395eeada3c8664792765ea402d8",
+    "count": "116582",
     "source": "anti-ad",
     "url": "https://anti-ad.net/domains.txt"
   },
